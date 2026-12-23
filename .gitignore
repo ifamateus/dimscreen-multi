@@ -1,0 +1,6 @@
+build/
+dist/
+dist-novo/
+__pycache__/
+*.pyc
+*.bak
